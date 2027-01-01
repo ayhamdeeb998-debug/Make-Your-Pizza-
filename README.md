@@ -1,0 +1,1 @@
+​A C# Windows Forms application (Pizza Project) built as part of Dr. Mohamed Abu Hadhoud's programming roadmap. It focuses on GUI design, event-driven logic, and dynamic pricing calculation based on selected pizza sizes and toppings.
